@@ -1,0 +1,22 @@
+NOTICE PERIOD IN THE LEASE
+3 months (Article 6.1).
+
+REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s): Relocation by employer (Lumio moving its headquarters to Magrathea) and the rented home is located in a high-demand rental area (Light City, Ursa Minor Beta). Proof must be enclosed when sending the letter.
+Article(s) of the Housing Code: Article L-213 (1° and 2°) and Appendix (Light City, Ursa Minor Beta); start of notice period governed by Article L-214.
+
+EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in 3 days
+Earliest possible departure: in 1 month and 3 days
+Compatible with the move in 5 weeks: yes
+Explanation: Under Article L-213, the notice period is reduced to 1 month for these reasons, starting on the day the landlord receives the notice letter (Article L-214). Leaving in 1 month and 3 days fits the move in 5 weeks without paying extra rent beyond the notice period (Article L-215).
+
+FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|---|---|---|
+| Article 4.1 | Requires payment exclusively by direct debit | Article L-220 (a) |
+| Article 4.2 | Imposes a 10% penalty per week of delay for late payment | Article L-220 (b) |
+| Article 7.3 | Requires insuring the home exclusively with Vogon Insurance | Article L-220 (d) |
+| Article 7.5 | Strictly forbids keeping any pet whatsoever in the home | Article L-220 (c) |

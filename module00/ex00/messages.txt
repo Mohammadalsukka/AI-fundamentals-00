@@ -1,0 +1,87 @@
+MESSAGE 1
+
+Tool used: ChatGPT
+Original prompt:
+write me an email for my boss
+Result:
+ChatGPT generated a generic professional email requesting a meeting with the manager, without specifying the purpose or providing any personal context.
+Improved prompt:
+I am a project manager at Lumio, a company with 40 employees. Our headquarters is moving from Light City to Magrathea in 5 weeks. Write a professional and polite email to my manager Marek asking about the exact moving date and time, what employees need to prepare, and which moving expenses the company will cover. Keep the email concise and professional.
+Result:
+Subject: Questions About the Upcoming Relocation
+
+Dear Marek,
+
+I hope you are doing well.
+
+As Lumio’s relocation to Magrathea is approaching, I would like to clarify a few details to help me prepare.
+
+Could you please confirm the exact moving date and time, explain what employees need to prepare, and let me know which relocation expenses will be covered by the company?
+
+Thank you for your time and assistance.
+
+Best regards,
+Project Manager
+
+What made the difference:
+Providing the AI with specific context, a clear purpose, and detailed questions made the email more relevant and useful.
+
+
+
+MESSAGE 2
+
+Tool used: ChatGPT
+Original prompt:
+dinner idea
+Result:
+ChatGPT suggested a general dinner idea without considering the number of people, children’s preferences, available time, or dietary habits.
+Improved prompt:
+I live with my partner and our two children, aged 9 and 6. We are moving to Magrathea in 5 weeks, so we are busy packing boxes. Suggest a quick and easy dinner for our family of four that takes no more than 30 minutes to prepare. We prefer simple homemade meals, chicken, rice, pasta, and vegetables. The children prefer mild flavors and familiar foods. Include the ingredients and preparation steps.
+Result:
+Dinner suggestion: Chicken and Vegetable Rice.
+
+Ingredients:
+
+2 cups of cooked rice.
+300 grams of chicken breast.
+1 carrot.
+1 bell pepper.
+1 small onion.
+1 tablespoon of olive oil.
+Salt and mild spices.
+
+Preparation:
+
+Cut the chicken into small pieces.
+Chop the vegetables.
+Heat olive oil in a pan and cook the chicken.
+Add the vegetables and cook for several minutes.
+Add the cooked rice and mix everything together.
+Season lightly and serve.
+
+Preparation time: 25 minutes.
+Servings: 4 people.
+
+What made the difference:
+Providing family information, food preferences, time limits, and the situation made the dinner suggestion more personalized and practical.
+
+
+
+MESSAGE 3
+
+Tool used: ChatGPT
+Original prompt:
+explain pensions
+Result:
+ChatGPT provided a general explanation of pensions, including retirement savings and payments received after people stop working. The explanation was not specifically adapted to a child’s understanding.
+Improved prompt:
+My 9-year-old child asked me why their grandmother does not work anymore. Explain what a pension is in very simple language that a 9-year-old can understand. Use an everyday example and keep the explanation short and friendly.
+Result:
+A pension is money that people receive when they get older and stop working.
+
+Imagine that Grandma worked for many years. During her working life, she and sometimes her employer saved money for her future. When she became older and retired, she started receiving money regularly to help her pay for food, clothes, and other needs.
+
+Think of it as a way to support people after they finish their working years, so they can continue living comfortably.
+
+What made the difference:
+Specifying the child’s age, the purpose of the explanation, and the desired simplicity helped the AI adapt its answer to the audience.
